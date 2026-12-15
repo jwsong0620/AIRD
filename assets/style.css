@@ -51,7 +51,7 @@ h3{font-size:17px;margin:0 0 8px}
 .notice-list{list-style:none;padding:0;margin:0}
 .notice-list li{position:relative;padding:11px 0 11px 92px;border-bottom:1px solid var(--line)}
 .notice-list li>span{position:absolute;left:0;color:var(--muted);font-variant-numeric:tabular-nums}
-.notice-list.big li{padding:16px 0}
+.notice-list.big li{padding-top:16px;padding-bottom:16px}
 .more{display:inline-block;margin-top:12px;font-weight:600}
 .contact-box{background:var(--bg-soft);padding:22px 24px;border-radius:4px}
 .contact-box p{margin:0 0 8px}
